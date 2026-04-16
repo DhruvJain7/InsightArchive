@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────
+# InsightArchive — Python requirements
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────
+
+# ── Backend ───────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# PostgreSQL driver
+psycopg2-binary==2.9.9
+
+# ORM
+sqlalchemy==2.0.30
+
+# Vector database (local, persistent)
+chromadb==0.5.0
+
+# ── Scanner ───────────────────────────────────
+opencv-python==4.9.0.80
+easyocr==1.7.1
+deep-translator==1.11.4
+requests==2.31.0
+
+# YOLOv8 — comment out if you don't need object detection
+# and want to use the full-frame fallback
+ultralytics==8.2.18
+
+# ── Shared utilities ──────────────────────────
+python-dotenv==1.0.1
